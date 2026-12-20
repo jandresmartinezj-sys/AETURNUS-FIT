@@ -1,7 +1,7 @@
 import { site } from "@/lib/site";
 
-// Preguntas habituales en tiendas de suplementos. Ajusta las respuestas a tus
-// políticas reales (tiempos, medios de pago, cambios).
+// Preguntas habituales en tiendas de suplementos. Ajusta los medios de pago
+// cuando estén definidos.
 const faqs = [
   {
     q: "¿Hacen envíos a toda Colombia?",
@@ -38,6 +38,10 @@ const faqs = [
   {
     q: "¿Qué pasa si mi pedido llega con algún problema?",
     a: "Revisa tu pedido al recibirlo. Si llegó incompleto, en mal estado o no corresponde a lo que pediste, escríbenos por WhatsApp con fotos y lo solucionamos.",
+  },
+  {
+    q: "¿Hacen cambios o devoluciones?",
+    a: "Sí, cambiamos sin costo el producto que llegue dañado, vencido o diferente al que pediste. Escríbenos por WhatsApp dentro de las 48 horas siguientes a la entrega, con fotos del producto y de la guía. El producto debe tener el sello de seguridad intacto. Por tratarse de productos de consumo, no se aceptan cambios de productos abiertos o en buen estado.",
   },
 ];
 
